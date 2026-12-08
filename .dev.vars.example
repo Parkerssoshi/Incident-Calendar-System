@@ -1,0 +1,12 @@
+# Local Cloudflare Workers secrets (copy this file to .dev.vars for local dev)
+# Never commit .dev.vars to git!
+
+# Initial Admin Email (auto-bootstrapped on first OTP request if users table has no matching user)
+INITIAL_ADMIN_EMAIL=admin@example.com
+
+# Optional HMAC/session pepper secret (recommended in production via `wrangler secret put SESSION_SECRET`)
+SESSION_SECRET=local-dev-change-this-secret-at-least-32-chars
+
+# Email provider secrets (only needed when EMAIL_PROVIDER=brevo or resend)
+# BREVO_API_KEY=xkeysib-your-brevo-api-key
+# RESEND_API_KEY=re_your-resend-api-key
